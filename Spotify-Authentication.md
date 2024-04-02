@@ -13,10 +13,7 @@ Welcome to the Spotify Integration API Documentation. This guide provides detail
   - [Recently Played Tracks](#get-apirecently-playeduserid)
   - [Recommended Tracks](#get-apirecommendeduserid)
   - [Top Genres](#get-apitop-genresuserid)
-- [Error Handling](#error-handling)
-- [Rate Limiting](#rate-limiting)
 - [Sample Request](#sample-request)
-- [Additional Information](#additional-information)
 
 ## Overview
 
