@@ -1,4 +1,4 @@
-# Shared Playlist API Documentation
+# Shared Playlist API Endpoints
 
 This documentation outlines the endpoints available in the Shared Playlist API, allowing users to create shared playlists, add tracks to playlists, and retrieve playlists and tracks.
 
