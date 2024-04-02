@@ -21,7 +21,7 @@ This API interfaces with Spotify to allow for user authentication, music recomme
 
 ## Base URL
 
-All API requests should be made to the `[base_url]`. Replace `[base_url]` with the actual URL of the API.
+All API requests should be made to the `http://localhost:6001/`.
 
 ## Authentication
 
