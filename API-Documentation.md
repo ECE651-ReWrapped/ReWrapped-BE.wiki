@@ -99,18 +99,6 @@ Identifies the top music genres for a specified user.
 
 - **500 Internal Server Error**: Returns an error message in case of failure.
 
-## Error Handling
-
-Errors are communicated using standard HTTP status codes, along with a JSON response that includes a detailed error message.
-
-- **401 Unauthorized**: The request lacks valid authentication credentials.
-- **404 Not Found**: The requested resource could not be located.
-- **500 Internal Server Error**: An unexpected condition was encountered on the server.
-
-## Rate Limiting
-
-To ensure equitable access to the API for all users, rate limiting is enforced. Clients exceeding these limits will receive a `429 Too Many Requests` response. Consult the API headers to track your current usage against the quota.
-
 ## Sample Request
 
 Here's an example of making a request to the API using JavaScript's Fetch API:
