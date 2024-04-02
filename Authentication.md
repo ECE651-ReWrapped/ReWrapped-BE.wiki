@@ -4,7 +4,6 @@ This guide provides detailed information on using the API to authenticate Spotif
 
 ## Table of Contents
 
-- [Overview](#overview)
 - [Base URL](#base-url)
 - [Spotify Authentication](#authentication)
   - [Login with Spotify](#get-loginspotify)
@@ -14,10 +13,6 @@ This guide provides detailed information on using the API to authenticate Spotif
   - [Recommended Tracks](#get-apirecommendeduserid)
   - [Top Genres](#get-apitop-genresuserid)
 - [Sample Request](#sample-request)
-
-## Overview
-
-This API interfaces with Spotify to allow for user authentication, music recommendation based on user preferences, retrieval of recently played tracks, and analysis of top genres.
 
 ## Base URL
 
