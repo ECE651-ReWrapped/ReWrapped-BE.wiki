@@ -1,12 +1,12 @@
 # API Documentation
 
-Welcome to the Spotify Integration API Documentation. This guide provides detailed information on using the API to authenticate Spotify users, fetch recently played tracks, recommend music based on user history, and identify top genres for users.
+This guide provides detailed information on using the API to authenticate Spotify users, fetch recently played tracks, recommend music based on user history, and identify top genres for users.
 
 ## Table of Contents
 
 - [Overview](#overview)
 - [Base URL](#base-url)
-- [Authentication](#authentication)
+- [Spotify Authentication](#authentication)
   - [Login with Spotify](#get-loginspotify)
   - [Spotify Callback](#get-callback)
 - [API Endpoints](#api-endpoints)
